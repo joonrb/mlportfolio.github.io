@@ -1,189 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jun Lee's ML Portfolio - About Me</title>
-  <!-- Google Font for a modern look -->
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    /* Decrease the height of the hero section */
-    .hero {
-      height: 30vh; /* Reduced from default height */
-      min-height: 200px;
-      margin-top: 60px; /* Add margin to prevent overlap with header */
-    }
-    
-    /* Style for the about section with image */
-    .about {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 30px;
-      align-items: flex-start;
-    }
-    
-    .profile-image {
-      width: 250px;
-      height: 250px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      flex-shrink: 0;
-    }
-    
-    .about-content {
-      flex: 1;
-      min-width: 300px;
-    }
-    
-    /* Style for the courses list */
-    .courses-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 5px;
-    }
-    
-    .course-tag {
-      background-color: #f0f0f0;
-      padding: 4px 10px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-    
-    .social-links {
-      margin: 20px 0;
-    }
-    
-    .social-links a {
-      margin-right: 15px;
-      text-decoration: none;
-      color: #0066cc;
-      font-weight: 500;
-      transition: color 0.3s;
-    }
-    
-    .social-links a:hover {
-      color: #004a99;
-    }
-    
-    .social-links a i {
-      margin-right: 5px;
-    }
-    
-    .introduction {
-      background-color: #f9f9f9;
-      padding: 20px;
-      border-radius: 8px;
-      margin: 15px 0;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-      line-height: 1.7;
-    }
-    
-    .download-btn {
-      display: inline-block;
-      padding: 10px 20px;
-      min-width: 180px;
-      text-align: center;
-      color: white;
-      background-color: #0066cc;
-      text-decoration: none;
-      border-radius: 4px;
-      transition: all 0.3s ease;
-      font-weight: 500;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-      margin-top: 10px;
-    }
-    
-    .download-btn:hover {
-      background-color: #0052a3;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 6px rgba(0,0,0,0.15);
-    }
-
-    @media (max-width: 768px) {
-      .profile-image {
-        width: 180px;
-        height: 180px;
-        margin: 0 auto 20px;
-        display: block;
-      }
-      
-      .about {
-        flex-direction: column;
-      }
-    }
-  </style>
+  <meta name="description" content="AI/ML research and engineering portfolio by Junwoo Lee: on-device multimodal AI, model training, inference optimization and conversational LLM systems.">
+  <title>Junwoo Lee — AI / ML Research Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <!-- Fixed Navigation Bar -->
-  <header class="navbar">
-    <div class="logo"><a href="index.html">Jun Lee's ML Portfolio</a></div>
-    <nav>
-      <a href="index.html">About Me</a>
-      <a href="projects.html">Projects</a>
-    </nav>
-  </header>
-
-  <!-- Hero Section with reduced height -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header"><div class="wrap nav-inner"><a class="brand" href="index.html">Junwoo Lee</a><nav aria-label="Main navigation"><a aria-current="page" href="index.html">About</a><a href="projects.html">Projects</a><a href="coursework.html">Coursework</a><a class="nav-external" href="https://github.com/joonrb" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
+<main id="main" class="wrap">
   <section class="hero">
-    <div class="hero-content">
-      <h1>Welcome to My Portfolio</h1>
-      <p>Explore my Machine Learning Projects and Professional Journey</p>
+    <div class="hero-text">
+      <p class="eyebrow">AI / ML Research &amp; Engineering</p>
+      <h1>Junwoo Lee</h1>
+      <p class="hero-lead">I build and evaluate AI models and systems for real-world use.</p>
+      <p class="hero-description">I graduated from New York University Abu Dhabi (NYUAD) with a B.S. in Computer Science and worked in academic AI research. My interests include multimodal learning, LLM applications, inference optimization, and user-centered AI systems.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="projects.html">Explore my projects</a>
+        <a class="button secondary" href="https://github.com/joonrb" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="text-link" href="https://www.linkedin.com/in/jun-lee-a7889a1a8/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="portrait-block"><img class="portrait" src="faceImage.JPG" alt="Portrait of Junwoo Lee" width="260" height="260"><div><strong>New York University Abu Dhabi</strong><p>B.S. Computer Science · 2025<br>Minors in Applied Mathematics &amp; Interactive Media</p></div></div>
+  </section>
+  <section class="content-section" aria-labelledby="featured">
+    <div class="section-heading"><h2 id="featured">Featured projects</h2><a class="text-link" href="projects.html">All projects →</a></div>
+    <div class="featured-grid">
+      <article class="featured-card">
+        <p class="project-meta">Research · 2025–2026</p>
+        <h3>SIGHTA-AI</h3>
+        <p>On-device visual assistance with a two-stage vision-language architecture that reduces the wait between a spoken question and the AI response.</p>
+        <div class="metric"><strong>84% less</strong><span>time to first token<br>1.50 s → 0.24 s</span></div>
+        <p class="project-note">IEEE ICIP 2026 · first author, accepted poster</p>
+        <a class="text-link" href="projects.html#sighta">Read case study →</a>
+      </article>
+      <article class="featured-card">
+        <p class="project-meta">Open source · 2026</p>
+        <h3>Open-Agent-Vtuber</h3>
+        <p>A Python-based conversational AI assistant with persistent memory retrieval, a tool-calling framework, model-provider abstraction, and integration with a voice/avatar interface.</p>
+        <div class="demo-strip"><span>Voice conversations</span><span>Hybrid memory</span><span>Tool calling</span></div>
+        <div class="card-links"><a class="text-link" href="projects.html#open-agent">Read case study →</a><a class="text-link" href="https://github.com/joonrb/Open-Agent-Vtuber/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">Video demos ↗</a></div>
+      </article>
+      <article class="featured-card compact">
+        <p class="project-meta">Research · 2025</p>
+        <h3>ChatSign</h3>
+        <p>Multimodal sign-language translation research involving video preprocessing, model fine-tuning, backbone changes, and comparative evaluation.</p>
+        <a class="text-link" href="projects.html#chatsign">Project overview →</a>
+      </article>
+      <article class="featured-card compact">
+        <p class="project-meta">Research · 2025–2026</p>
+        <h3>Robotics / VLA</h3>
+        <p>Reproduced and evaluated research policies on an xArm7 robot, investigated training-data issues, and improved grasp accuracy through a second observation.</p>
+        <a class="text-link" href="projects.html#robotics">Project overview →</a>
+      </article>
     </div>
   </section>
-
-  <!-- Main Content -->
-  <main class="container">
-    <!-- About Section with Image moved to right -->
-    <section class="about">
-      <div class="about-content">
-        <h2>About Me</h2>
-        <p><strong>Name:</strong> Jun Lee</p>
-        <p><strong>School:</strong> New York University</p>
-        
-        <!-- Introduction moved to About section -->
-        <div class="introduction">
-          <p>
-            I am a Computer Science student at NYU Abu Dhabi with a strong foundation in machine learning and software engineering. 
-            My experience includes developing machine learning models for cybersecurity competitions, healthcare applications, 
-            and interactive projects, driven by a passion for leveraging AI to solve real-world challenges.
-          </p>
-        </div>
-        
-        <p><strong>Past Courses:</strong></p>
-        <div class="courses-list">
-          <span class="course-tag">Data Structures</span>
-          <span class="course-tag">Algorithms</span>
-          <span class="course-tag">Operating Systems</span>
-          <span class="course-tag">Networks</span>
-          <span class="course-tag">Software Engineering</span>
-          <span class="course-tag">Applied Machine Learning</span>
-          <span class="course-tag">Database Management (NYU)</span>
-          <span class="course-tag">Computer Security (NYU)</span>
-          <span class="course-tag">Virtual Reality Research and Applications</span>
-        </div>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/jun-lee-a7889a1a8/" target="_blank">
-            <i class="fab fa-linkedin"></i>LinkedIn
-          </a> |
-          <a href="https://github.com/joonrb?tab=repositories" target="_blank">
-            <i class="fab fa-github"></i>GitHub
-          </a> |
-          <a href="projects.html">Projects</a>
-        </div>
-        <p>
-          <a class="download-btn" href="resume.pdf" download="resume.pdf">Download My Resume</a>
-        </p>
-      </div>
-      
-      <!-- Image now on the right -->
-      <img src="faceImage.JPG" alt="Jun Lee" class="profile-image">
-    </section>
-  </main>
-  
-  <!-- Add Font Awesome for social icons -->
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <section class="content-section experience-section" aria-labelledby="experience">
+    <h2 id="experience">Research experience</h2>
+    <div class="experience-row"><div><h3>Junior Research Scientist</h3><p>NYU Abu Dhabi</p></div><div><p class="project-meta">Nov 2025 – Nov 2026</p><p>Multimodal AI, on-device inference, and vision-language-action research. Led SIGHTA-AI from system design through implementation, evaluation, and paper writing.</p></div></div>
+    <div class="experience-row"><div><h3>Research Assistant</h3><p>NYU Abu Dhabi</p></div><div><p class="project-meta">Jun 2025 – Sep 2025</p><p>Sign-language translation research with PyTorch training, video data preparation, architecture experiments, and prototype demonstrations.</p></div></div>
+  </section>
+  <section class="content-section" aria-labelledby="skills">
+    <h2 id="skills">Technical focus</h2>
+    <div class="skills-grid">
+      <div><h3>Model research</h3><p>LLM / VLM, fine-tuning, PyTorch, Hugging Face Transformers</p></div>
+      <div><h3>Evaluation &amp; optimization</h3><p>Experimental design, model comparison, quantization, inference latency, BLEU &amp; ROUGE</p></div>
+      <div><h3>Development</h3><p>Python, NumPy, pandas, OpenCV, Linux, Git, HPC / Slurm (foundational)</p></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap"><span>Junwoo Lee</span><div><a href="https://github.com/joonrb" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/jun-lee-a7889a1a8/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></footer>
 </body>
 </html>
