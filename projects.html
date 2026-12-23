@@ -14,7 +14,7 @@
   <section class="page-intro">
     <h1>Research &amp; projects</h1>
     <p>Selected research and personal projects, with my contributions, methods, and outcomes.</p>
-    <nav class="jump-links" aria-label="Project navigation"><a href="#sighta">SIGHTA-AI</a><a href="#open-agent">Open-Agent-Vtuber</a><a href="#chatsign">ChatSign</a><a href="#robotics">Robotics / VLA</a><a href="#wordlaga">WordLaga</a></nav>
+    <nav class="jump-links" aria-label="Project navigation"><a href="#sighta">SIGHTA-AI</a><a href="#open-agent">Open-Agent-Vtuber</a><a href="#chatsign">ChatSign</a><a href="#robotics">Robotics / In-context learning</a><a href="#wordlaga">WordLaga</a></nav>
   </section>
 
   <article class="case-study" id="sighta">
@@ -82,17 +82,44 @@
   </article>
 
   <article class="case-study" id="robotics">
-    <div class="case-heading"><div><p class="project-meta">Research · 2025–2026</p><h2>Robotics / VLA policy evaluation</h2><p class="subtitle">Reproducing and adapting learning-based robot policies</p></div></div>
-    <p>Investigated the transfer of published learning-based policies to physical robot manipulation on an xArm7 platform.</p>
+    <div class="case-heading"><div><p class="project-meta">Research · 2026</p><h2>Robotics / In-context imitation learning</h2><p class="subtitle">Reproduction and adaptation of few-shot robot policies on xArm7</p></div></div>
+    <p>Reproduced published imitation learning frameworks in our lab's xArm7 environment, adapting demonstrations, perception, and robot control for few-shot manipulation. The work focused on reproducibility, generalization, and real-world deployment.</p>
     <div class="case-grid">
-      <div><h3>My contribution</h3><ul class="contributions">
-        <li>Reproduced, adapted, and evaluated KAT and Instant Policy implementations on a physical robot; compared in-context learning with different LLMs.</li>
-        <li>Reconstructed the Instant Policy training pipeline from existing inference code, resolved data-pairing errors, and conducted training and fine-tuning experiments.</li>
-        <li>Investigated grasp failures caused by depth-estimation error and introduced a second close-range observation before grasping.</li>
-      </ul></div>
-      <div class="result-panel"><h3>Observed grasp error</h3><p class="result-number">~3 mm</p><p>Reduced error from several centimeters to approximately 3 mm in the tested setup with a close-range re-observation step.</p></div>
+      <div>
+        <h3>Keypoint Action Tokens (KAT)</h3>
+        <ul class="contributions">
+          <li>Adapted KAT's observation and action tokenization to simulated ALOHA Transfer Cube, PushT, and physical xArm7 pick-and-place tasks using frozen LLMs.</li>
+          <li>Evaluated Qwen3-4B, Qwen3-8B, and Gemini 2.5 Flash, investigating the effects of demonstration count, model capacity, and observation representation on generalization.</li>
+          <li>Developed background-aware DINOv2 keypoint extraction and refined RGB-D hand-eye calibration for object localization.</li>
+          <li>Implemented a two-stage visual observation pipeline that moves the wrist camera closer to the object and re-estimates its position before grasping.</li>
+        </ul>
+      </div>
+      <div class="result-panel">
+        <h3>KAT outcomes</h3>
+        <p class="result-number">240 <small>rollouts</small></p>
+        <p>Systematic evaluation across two simulation environments, three demonstration counts, and two test distributions.</p>
+        <p class="result-number">100% <small>peak success</small></p>
+        <p>In-distribution ALOHA with Qwen3-8B and 10 or 20 demonstrations. Shifted ALOHA and PushT had 0% success, revealing limits of the tested adaptation.</p>
+        <p class="result-number">~3 mm <small>localization error</small></p>
+        <p>Documented close-range object localization in the lab setup. A physical xArm7 pick-and-place experiment also succeeded using five demonstrations.</p>
+      </div>
     </div>
-    <div class="tags"><span>Vision-language-action</span><span>Robot manipulation</span><span>In-context learning</span><span>Training pipelines</span></div>
+    <div class="case-grid">
+      <div>
+        <h3>Instant Policy</h3>
+        <ul class="contributions">
+          <li>Reproduced and adapted the published graph diffusion-based imitation learning framework for manipulation tasks on the lab's xArm7.</li>
+          <li>Reconstructed the training pipeline from the existing inference implementation and resolved demonstration data-pairing errors.</li>
+          <li>Conducted model training, fine-tuning, and physical deployment experiments in the laboratory environment.</li>
+        </ul>
+      </div>
+      <div class="result-panel">
+        <h3>Instant Policy outcomes</h3>
+        <p>The reconstructed training workflow supported training and fine-tuning on correctly paired demonstration data. The adapted policy was evaluated through physical deployment experiments on the xArm7.</p>
+      </div>
+    </div>
+    <div class="publication"><p><strong>Reference research</strong><br><a href="https://arxiv.org/abs/2403.19578" target="_blank" rel="noopener noreferrer">Keypoint Action Tokens (RSS 2024) ↗</a> · <a href="https://arxiv.org/abs/2411.12633" target="_blank" rel="noopener noreferrer">Instant Policy (ICLR 2025) ↗</a></p></div>
+    <div class="tags"><span>In-context imitation learning</span><span>xArm7</span><span>DINOv2</span><span>Graph diffusion</span><span>MuJoCo</span><span>RGB-D perception</span><span>Training pipelines</span></div>
   </article>
 
   <article class="case-study" id="wordlaga">
